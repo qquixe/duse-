@@ -170,85 +170,98 @@
 <header class="pp-hero">
   <p class="pp-eyebrow">Yasal</p>
   <h1 class="pp-title">Gizlilik Politikası</h1>
-  <p class="pp-date">Son güncelleme: 10 Mayıs 2026</p>
+  <p class="pp-date">Son güncelleme: 11 Aralık 2026</p>
 </header>
 
 <main class="pp-wrap">
 
   <div class="pp-section">
     <div class="pp-highlight">
-      <p>DÜŞÉ, kişisel verilerinizi sunucularımıza göndermez, toplamaz veya üçüncü taraflarla paylaşmaz. Tüm veriler yalnızca kendi cihazınızda saklanır.</p>
+      <p>DÜŞÉ hesap gerektirmez. Rüya kayıtların, ses karışımların ve tercihlerin sunucularımıza gönderilmez; yalnızca cihazında saklanır. Reklam yok, takip yok.</p>
     </div>
   </div>
 
   <div class="pp-section">
     <h2>1. Uygulama Hakkında</h2>
-    <p>DÜŞÉ, uyku kalitesini artırmayı hedefleyen bir web uygulamasıdır. Uygulama; ses atölyesi, nefes egzersizleri, uyku rutini oluşturma, rüya günlüğü ve besin rehberi gibi modüller içerir.</p>
-    <p>DÜŞÉ, sunucu taraflı altyapı kullanmayan, tamamen istemci tabanlı (client-side) bir Progressive Web App (PWA) olarak çalışır.</p>
+    <p>DÜŞÉ; Android (ve ileride iOS) için uyku sesleri, nefes egzersizleri, gece rutini, uyku döngüsü hesaplayıcı ve rüya günlüğü içeren bir uygulamadır. Ayrıca <a href="https://duseapp.com.tr" class="pp-link">duseapp.com.tr</a> adresinde web sürümü (PWA) bulunur; web sürümünde veriler tarayıcının localStorage alanında, aynı şekilde yalnızca cihazında tutulur.</p>
   </div>
 
   <div class="pp-section">
-    <h2>2. Toplanan Veriler</h2>
-    <p>DÜŞÉ, aşağıdaki verileri <strong>yalnızca cihazınızda</strong> saklar:</p>
+    <h2>2. Cihazında Saklanan Veriler</h2>
     <ul>
-      <li>Rüya günlüğü kayıtları (yazdığınız notlar)</li>
-      <li>Tercih ettiğiniz ses ve atmosfer ayarları</li>
-      <li>Onboarding tamamlama durumu</li>
-      <li>Uyku rutini ve mod tercihleri</li>
+      <li>Rüya günlüğü kayıtları ve etiketleri</li>
+      <li>Kayıtlı ses karışımları, ses düzeyleri ve uyku zamanlayıcısı tercihleri</li>
+      <li>Uyku ve uyanış saatin, dil seçimin, tanıtım ve öneri seçimlerin (ruh hali, ortam, süre)</li>
+      <li>Bu geceki rutin adımların</li>
     </ul>
-    <p>Bu veriler tarayıcınızın <strong>localStorage</strong> alanında tutulur. Herhangi bir sunucuya iletilmez. Uygulamayı cihazınızdan kaldırdığınızda veya tarayıcı verilerini temizlediğinizde bu bilgiler de silinir.</p>
+    <p>Bu veriler uygulamanın cihazdaki yerel veritabanında ve ayar dosyasında tutulur. Android'in otomatik bulut yedeklemesi bu uygulama için kapalıdır. Uygulamayı kaldırdığında bu veriler silinir.</p>
   </div>
 
   <div class="pp-section">
-    <h2>3. Toplanmayan Veriler</h2>
-    <p>DÜŞÉ kesinlikle şunları toplamaz:</p>
+    <h2>3. Yedekleme (Senin Başlattığın)</h2>
+    <p>Ayarlar'dan "Yedeği dışa aktar" dediğinde kayıtların bir JSON dosyası olarak oluşturulur ve senin seçtiğin uygulamayla (ör. Drive, e-posta) paylaşılır. Bu dosyanın nereye gideceğini sen seçersin; DÜŞÉ onu hiçbir yere kendiliğinden göndermez.</p>
+  </div>
+
+  <div class="pp-section">
+    <h2>4. İsteğe Bağlı Hata Raporları</h2>
+    <p>Ayarlar'daki "Hata raporlarını paylaş" seçeneği varsayılan olarak kapalıdır. Açarsan, uygulama çöktüğünde yalnızca teknik hata bilgisi (hata türü, kod satırları, cihaz modeli ve Android sürümü, uygulama sürümü) Sentry (Functional Software, Inc.) hizmetine iletilir. Rüya metinlerin, günlük kayıtların, karışım adların, kimliğin ve IP adresin gönderilmez. İstediğin an kapatabilirsin.</p>
+  </div>
+
+  <div class="pp-section">
+    <h2>5. Toplanmayan Veriler</h2>
+    <p>DÜŞÉ şunları toplamaz:</p>
     <ul>
-      <li>Ad, soyad, e-posta veya telefon numarası</li>
+      <li>Ad, e-posta veya telefon numarası</li>
       <li>Konum bilgisi</li>
-      <li>Kullanım istatistikleri veya analitik verisi</li>
-      <li>Cihaz kimliği veya reklam tanımlayıcısı</li>
-      <li>Kamera veya mikrofon erişimi</li>
       <li>Kişiler veya takvim bilgisi</li>
+      <li>Kamera veya mikrofon erişimi</li>
+      <li>Reklam kimliği</li>
+      <li>Kullanım analitiği</li>
     </ul>
   </div>
 
   <div class="pp-section">
-    <h2>4. Üçüncü Taraf Hizmetler</h2>
-    <p>DÜŞÉ yalnızca aşağıdaki üçüncü taraf hizmetleri kullanır:</p>
+    <h2>6. İzinler</h2>
     <ul>
-      <li><strong>Google Fonts</strong> — Tipografi için (Cormorant Garamond, Outfit). Google Fonts'un kendi <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" class="pp-link">gizlilik politikası</a> geçerlidir.</li>
-      <li><strong>Netlify</strong> — Uygulama sunucusu. Netlify standart erişim logları tutabilir. Netlify'ın <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener" class="pp-link">gizlilik politikası</a> geçerlidir.</li>
+      <li><strong>Bildirim ve ön plan hizmeti:</strong> ses çalarken kilit ekranı kontrolleri ve medya bildirimi için.</li>
+      <li><strong>Uyanık tutma:</strong> ekran kilitliyken sesin kesilmemesi ve nefes seansı sürerken ekranın kararmaması için.</li>
+      <li><strong>İnternet:</strong> yalnızca isteğe bağlı hata raporları için.</li>
     </ul>
-    <p>Bu hizmetler dışında herhangi bir reklam ağı, analitik aracı veya takip sistemi kullanılmamaktadır.</p>
   </div>
 
   <div class="pp-section">
-    <h2>5. Çocukların Gizliliği</h2>
+    <h2>7. Reklam ve Üçüncü Taraflar</h2>
+    <p>Reklam yoktur, takip sistemi yoktur. Yazı tipleri uygulamanın içindedir; dışarıdan yüklenmez. Tek üçüncü taraf, yalnızca sen açarsan çalışan Sentry hata raporlamasıdır.</p>
+    <p>Web sürümü (duseapp.com.tr) yazı tipleri için Google Fonts'u ve barındırma için Netlify'ı kullanır; bu hizmetlerin kendi <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" class="pp-link">gizlilik</a> ve <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener" class="pp-link">erişim günlüğü</a> politikaları geçerlidir.</p>
+  </div>
+
+  <div class="pp-section">
+    <h2>8. Çocukların Gizliliği</h2>
     <p>DÜŞÉ, 13 yaşın altındaki çocuklara yönelik değildir ve bu yaş grubundan bilerek veri toplamaz. Ebeveyn veya yasal vasi olarak endişeniz varsa bizimle iletişime geçebilirsiniz.</p>
   </div>
 
   <div class="pp-section">
-    <h2>6. Verilerinizin Kontrolü</h2>
-    <p>Uygulama içinde saklanan tüm veriler tamamen sizin kontrolünüzdedir:</p>
+    <h2>9. Verilerinin Kontrolü</h2>
+    <p>Saklanan tüm veriler tamamen senin kontrolündedir:</p>
     <ul>
-      <li>Tarayıcı ayarlarından site verilerini temizleyerek tüm verileri silebilirsiniz</li>
-      <li>Rüya günlüğü kayıtlarını uygulama içinden tek tek silebilirsiniz</li>
-      <li>Uygulama izinleri (bildirim vb.) tarayıcı ayarlarından kaldırılabilir</li>
+      <li>Rüya günlüğü kayıtlarını uygulama içinden tek tek silebilirsin</li>
+      <li>Ayarlar'dan yedeğini alabilirsin</li>
+      <li>Uygulamayı kaldırarak tüm verileri silebilirsin (web sürümünde tarayıcı site verilerini temizleyerek)</li>
     </ul>
   </div>
 
   <div class="pp-section">
-    <h2>7. Güvenlik</h2>
-    <p>DÜŞÉ, HTTPS üzerinden sunulmaktadır. Verileriniz cihazınızın yerel depolama alanında bulunduğundan, cihaz güvenliği doğrudan veri güvenliğinizi etkiler.</p>
+    <h2>10. Güvenlik</h2>
+    <p>Verilerin cihazının yerel depolama alanında bulunduğundan, cihaz güvenliği doğrudan veri güvenliğini etkiler. İsteğe bağlı hata raporları ve web sürümü HTTPS üzerinden iletilir.</p>
   </div>
 
   <div class="pp-section">
-    <h2>8. Politika Değişiklikleri</h2>
+    <h2>11. Politika Değişiklikleri</h2>
     <p>Bu gizlilik politikası gerektiğinde güncellenebilir. Değişiklikler bu sayfada yayımlanacak ve "Son güncelleme" tarihi güncellenecektir.</p>
   </div>
 
   <div class="pp-section">
-    <h2>9. İletişim</h2>
+    <h2>12. İletişim</h2>
     <p>Gizlilik politikasına ilişkin sorularınız için:</p>
     <ul>
       <li>E-posta: <a href="mailto:yucetasyigit289@gmail.com" class="pp-link">yucetasyigit289@gmail.com</a></li>
